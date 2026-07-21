@@ -3,7 +3,7 @@
  * Plugin Name: SaveDat Iframe Widget for Elementor
  * Description: Custom iframe widget for Elementor with Dynamic Tags support for ACF and JetEngine fields.
  * Version: 1.0.0
- * Author: SaveDat
+ * Author: Владимир Козлов
  * Text Domain: savedat-iframe
  */
 
